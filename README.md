@@ -1,72 +1,19 @@
-<div align="center">
-  <img src="./assets/cover.svg" width="100%" alt="Jerry — Education, Engineering, and Open Source" />
+![Jerry · Education, engineering and open source](./assets/cover.svg)
 
-  <h1>Hi, I'm Jerry.</h1>
+## Hi, I’m Jerry 👋
 
-  <p><strong>STEM educator · Self-taught software developer · Product builder</strong></p>
+I teach math and science in Taiwan. I studied chemical engineering at National Taiwan University and taught myself to code. My favorite projects start with a question from a student or a problem a colleague runs into every day.
 
-  <p>From chemical engineering to software engineering — building practical tools for learning and real-world operations.</p>
+我在台灣教數學和自然，從台大化工跨進軟體開發。我喜歡把學生看不懂的現象做成可以動手試的教材，也把老師和店員每天重複的工作變簡單。
 
-  <p><a href="#selected-projects">Explore my projects</a> · <a href="#what-im-exploring">What I'm working on</a> · <a href="https://github.com/jerry200176-png">GitHub</a></p>
-</div>
+### Selected projects · 作品
 
----
+- [AllTrue Learning Lab](https://github.com/jerry200176-png/alltrue-learning-lab) · An interactive 3D teaching prototype in Traditional Chinese. 用互動模型探索透鏡成像、等高線和原子結構。
+- [AllTrue](https://github.com/jerry200176-png/AllTrue_System) · Operations software for tutoring centers. 把排課、點名、學習紀錄、帳務和家長聯繫放在同一個工作流程。
+- [Sunrise Cafe](https://github.com/jerry200176-png/sunrise-cafe) · Reservations and daily operations for a café. 從預約、LINE 訂金確認到現場管理。
 
-### About me
+### Currently exploring · 近期探索
 
-I'm based in Taiwan and have a background in **Chemical Engineering at National Taiwan University**. Alongside teaching mathematics and science, I taught myself to build software and started turning everyday problems into products.
+How can students see why the length of a day changes with latitude and season? **Sun Lab** is my browser-based 3D prototype for exploring that question.
 
-My interests sit at the intersection of **education, product engineering, and AI-assisted development**. I care less about adding features for their own sake and more about whether a tool helps someone learn, work, or make better decisions.
-
-- **Education:** Explaining scientific ideas through first principles, interactive models, and focused practice.
-- **Product:** Designing workflows around actual users — teachers, students, parents, and operators.
-- **Engineering:** Building maintainable systems with automated testing, clear release evidence, and careful production changes.
-
-> **中文簡介：** 台大化工背景、自學軟體開發的 STEM 教育工作者。我關注如何用可靠、好用的數位工具，讓學習更直觀，也讓日常營運更有效率。
-
-### Selected projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3><a href="https://github.com/jerry200176-png/AllTrue_System">AllTrue</a></h3>
-<p>An operations platform for multi-campus tutoring centers, bringing scheduling, attendance, learning records, billing, and parent communication into one workflow.</p>
-<p><code>Vue 3</code> <code>Laravel</code> <code>MySQL</code> <code>GitHub Actions</code></p>
-<p><a href="https://github.com/jerry200176-png/AllTrue_System">View repository →</a></p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3><a href="https://github.com/jerry200176-png/sunrise-cafe">Sunrise Cafe</a></h3>
-<p>A reservation and operations system for a café, covering room bookings, LINE-based deposit workflows, and an administrative dashboard.</p>
-<p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>LINE API</code></p>
-<p><a href="https://github.com/jerry200176-png/sunrise-cafe">View repository →</a></p>
-
-</td>
-</tr>
-</table>
-
-### What I'm exploring
-
-**Sun Lab — interactive solar motion learning**  
-A browser-based 3D teaching prototype for exploring the Sun's apparent path, seasons, latitude, daylight, and Earth's axial tilt. *In development; public demo and source repository are not yet linked.*
-
-**Open educational tools**  
-I'm interested in curriculum-aligned STEM learning experiences, concept maps, science simulations, and Traditional Chinese localization for learners in Taiwan.
-
-### Tools used across my projects
-
-`TypeScript` · `JavaScript` · `Python` · `Vue` · `Next.js` · `Laravel` · `Three.js` · `MySQL` · `PostgreSQL / Supabase` · `GitHub Actions`
-
-My development workflow uses AI agents for implementation and review, with human judgment and evidence-based checks for correctness, security, and release readiness.
-
----
-
-<div align="center">
-  <strong>Build to understand. Test to trust. Improve to help.</strong>
-  <br />
-  <sub>Based in Taiwan · Open to thoughtful collaboration on education and developer tools</sub>
-  <br /><br />
-  <a href="https://github.com/jerry200176-png">GitHub profile</a>
-</div>
+[More repositories](https://github.com/jerry200176-png?tab=repositories)
